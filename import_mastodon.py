@@ -336,7 +336,7 @@ CONTENT_FOOTER = \"""Contents &copy; {date} - {author} - Powered by
                         os.path.join(self.output_folder, "images")
                         )
             
-            image_html += """<p><img src="{}"""".format(
+            image_html += '<p><img src="{}"'.format(
                 os.path.join("..", "..", "images", f.split("/")[-1]),
                 )
             
